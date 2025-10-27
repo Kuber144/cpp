@@ -1,0 +1,12 @@
+CompileFlags:
+  Add:
+    - -std=c++17
+    - -D__NO_FLOAT128__
+    - -Wno-unsupported
+    - -Wno-unknown-warning-option
+    - -Wno-invalid-token-paste
+    - -Wno-reserved-id-macro
+    - -Wno-c++11-extensions
+    - -I/opt/homebrew/Cellar/gcc/15.1.0/include/c++/15
+    - -I/opt/homebrew/Cellar/gcc/15.1.0/include/c++/15/aarch64-apple-darwin24
+    - -I/opt/homebrew/Cellar/gcc/15.1.0/include/c++/15/backward
